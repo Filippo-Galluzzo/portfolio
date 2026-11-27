@@ -1,0 +1,2 @@
+Inserisci in questa cartella il tuo curriculum in PDF e chiamalo esattamente: CV-Filippo-Galluzzo.pdf
+Il pulsante nella homepage punta già a questo nome di file.
